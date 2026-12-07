@@ -439,7 +439,7 @@
  "featured": "pydata-boston-nov-4-2026",
  "_meta": {
   "note": "Upcoming/Past is NOT stored per event. It is derived at generation time from startDate/endDate/monthKey/statusOverride (see build_events_v3_fixed.py derive_status). Regenerate after events pass to refresh the split.",
-  "statusReferenceDate": "2026-11-30",
+  "statusReferenceDate": "2026-12-06",
   "rules": "day: upcoming if endDate (or startDate) >= reference date, else past. month: upcoming if monthKey >= reference year-month, else past; display date is never converted to an exact day. range/series: statusOverride only, with a stated reason. sortDate is a sort key only and is never displayed as an event date."
  }
 }
