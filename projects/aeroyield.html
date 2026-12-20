@@ -237,7 +237,9 @@
   </footer>
   <script src="../assets/js/main.js"></script>
 <script>
-document.querySelectorAll('.nav-drop button').forEach(function(b){b.addEventListener('click',function(){var ex=b.getAttribute('aria-expanded')==='true';b.setAttribute('aria-expanded',!ex);b.parentElement.classList.toggle('open',!ex);});});
+document.querySelectorAll('.nav-drop').forEach(function(d){var b=d.querySelector('button');b.addEventListener('click',function(e){e.stopPropagation();var was=d.classList.contains('open');document.querySelectorAll('.nav-drop.open').forEach(function(o){o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false');});if(!was){d.classList.add('open');b.setAttribute('aria-expanded','true');}});});
+document.addEventListener('click',function(){document.querySelectorAll('.nav-drop.open').forEach(function(o){o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false');});});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'){document.querySelectorAll('.nav-drop.open').forEach(function(o){o.classList.remove('open');o.querySelector('button').setAttribute('aria-expanded','false');});}});
 </script>
 </body>
 </html>
