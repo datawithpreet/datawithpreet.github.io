@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#111111"/>
+  <rect x="0" y="0" width="800" height="8" fill="#e0632a"/>
+  <text x="80" y="118" font-family="Georgia, 'Times New Roman', serif" font-size="25" letter-spacing="5" fill="#e0632a">RUTGERS UNIVERSITY · UHACCS</text>
+  <text x="80" y="212" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#faf8f2">HackRU</text>
+  <text x="80" y="292" font-family="Georgia, 'Times New Roman', serif" font-size="72" fill="#faf8f2">Spring 2027</text>
+  <rect x="80" y="322" width="64" height="5" fill="#e0632a"/>
+  <text x="80" y="378" font-family="Georgia, 'Times New Roman', serif" font-size="28" fill="#faf8f2">Judging · Elements of Avatar</text>
+  <text x="80" y="428" font-family="Arial, Helvetica, sans-serif" font-size="22" fill="#b8b0a4">February 21, 2027 · New Brunswick, NJ</text>
+</svg>

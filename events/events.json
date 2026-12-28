@@ -144,6 +144,44 @@
   },
   {
    "categories": [
+    "Hackathons",
+    "University Sessions"
+   ],
+   "date": "February 21, 2027",
+   "format": "In person",
+   "highlights": [
+    "Judge at HackRU Spring 2027",
+    "Elements of Avatar theme",
+    "Judging: February 21, 2027, 12:00–4:00 PM"
+   ],
+   "image": "https://datawithpreet.github.io/assets/img/landmarks/hackru-spring-2027-feb-21-2027-tile.svg",
+   "imageAlt": "Illustrated tile for HackRU Spring 2027 judging at Rutgers University",
+   "location": "Rutgers University, New Brunswick, NJ",
+   "organizer": "UHACCS, Rutgers University",
+   "role": "Judge",
+   "roleText": [
+    "Judge at HackRU Spring 2027 on February 21, 2027, 12:00–4:00 PM.",
+    "Registered as a judge on November 30, 2026, confirming availability for the judging session."
+   ],
+   "short": "Judge at HackRU Spring 2027 at Rutgers University, judging on Sunday, February 21, 12:00–4:00 PM.",
+   "shortTitle": "HackRU Spring 2027",
+   "slug": "hackru-spring-2027-feb-21-2027",
+   "story": [
+    "HackRU is Rutgers University’s hackathon, run by UHACCS. The Spring 2027 edition runs February 20–21 with an “Elements of Avatar” theme and air, water, fire, and earth tracks.",
+    "Preet is judging on Sunday, February 21, 2027, from 12:00 to 4:00 PM, in person at Rutgers University in New Brunswick, NJ."
+   ],
+   "time": "12:00–4:00 PM",
+   "title": "HackRU Spring 2027 — Judging",
+   "sortDate": "2027-02-21",
+   "datePrecision": "day",
+   "startDate": "2027-02-21",
+   "endDate": null,
+   "statusOverride": null,
+   "monthKey": null,
+   "mediaType": "illustration"
+  },
+  {
+   "categories": [
     "Hackathons"
    ],
    "date": "April 2027",
@@ -439,7 +477,7 @@
  "featured": "pydata-boston-nov-4-2026",
  "_meta": {
   "note": "Upcoming/Past is NOT stored per event. It is derived at generation time from startDate/endDate/monthKey/statusOverride (see build_events_v3_fixed.py derive_status). Regenerate after events pass to refresh the split.",
-  "statusReferenceDate": "2026-12-27",
+  "statusReferenceDate": "2026-12-28",
   "rules": "day: upcoming if endDate (or startDate) >= reference date, else past. month: upcoming if monthKey >= reference year-month, else past; display date is never converted to an exact day. range/series: statusOverride only, with a stated reason. sortDate is a sort key only and is never displayed as an event date."
  }
 }
